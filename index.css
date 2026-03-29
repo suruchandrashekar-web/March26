@@ -1,0 +1,305 @@
+*{
+    margin-top: 0px;
+}
+.navbar{
+    width: 100%;
+    height: 50px;
+   /* border: 2px solid black;*/
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    background-color: black;
+    position: fixed;
+   
+}
+.child{
+   width: 100px;
+    height: 50px;
+    /*border: 2px solid black;*/
+   /* background-color: red;*/
+    color: white;
+    margin-top: 16px;
+    font-size: 15px;   
+}
+.maincontianer{
+    width: 100%;
+    height: 4500px;
+   /* border: 2px solid black;*/
+}
+.image{
+    width: 100%;
+    height: 800px;
+    /*border: 2px solid black;*/
+}
+.secondcontainer{
+    width: 650px;
+    height: 520px;
+   /* border: 2px solid black;*/
+    margin-left: 420px;
+}
+.headerline{
+    color:white;
+    background-color: black;
+    display: inline-block;
+    text-align: center;
+    margin-left: 240px;
+    font-size: 20px;
+    margin-top: 30px;
+    border-radius: 3px;
+}
+.headerparagraph{
+    margin-top: 40px;
+    font-size: 20px;
+    line-height: 30px;
+    margin-left: 20px;
+    margin-right: 0px;
+}
+.headerparagrapg2{
+    font-size: 20px;
+    line-height: 30px;
+    margin-left: 20px;
+    margin-top: 40px;
+}
+.headerparagrapg3{
+    font-size: 20px;
+    line-height: 30px;
+   /* margin-left: 20px;*/
+    margin-top: 60px;
+    width: 100%;
+    height: 90px;
+    padding-top: 14px;
+    /*border: 2px solid black;*/
+    background-color: wheat;
+}
+.thirdcontainer{
+    width: 650px;
+    height: 400px;
+   /* border: 2px solid black;*/
+    margin-left: 420px;
+
+}
+img{
+    width: 100%;
+    height: 100%;
+}
+.fourthcontainer{
+    width: 650px;
+    height: 100px;
+  /*  border: 2px solid black;*/
+    margin-left: 420px;
+}
+.open{
+    margin-top: 10px;
+    margin-left: 20px;
+}
+.pm{
+    margin-left: 190px;
+    margin-top: -45px;
+    font-size: 20px;
+}
+.addrees{
+    margin-left: 20px;
+}
+.Am{
+    margin-left: 125px;
+    margin-top: -42px;
+    font-size: 20px;
+}
+.fivecontainer{
+     width: 130px;
+    height: 28px;
+    /*border: 2px solid black;*/
+    background-color: black;
+    display: inline-block;
+    margin-left: 680px;
+    margin-top: 20px;
+}
+.menu{
+     color:white;
+     text-align: center;
+     display: inline-block;
+     
+}
+.sixbox{
+    margin-top: 30px;
+    width: 650px;
+    height: 650px;
+ /*   border: 2px solid black;*/
+    margin-left: 420px;
+    position: relative;
+    
+    
+}
+.btn1{
+    width: 325px;
+    height: 38px;
+  /*  border: 2px solid black;*/
+    font-size: 18px;
+
+}
+.btn2{
+    margin-top: -30px;
+    margin-left: 325px;
+    width: 325px;
+    height: 38px;
+  /*  border: 2px solid black;*/
+    position: absolute;
+    top: 30px;
+    font-size: 18px;
+    box-shadow: 20px;
+}
+.sevenbox{
+    margin-top: 10px;
+    margin-left: 420px;
+    width: 650px;
+    height: 420px;
+   /* border: 2px solid black;*/
+
+}
+.eightbox{
+    width: 650px;
+    height: 50px;
+   /* border: 2px solid black;*/
+    margin-top: 30px;
+    margin-left: 420px;
+}
+.eigth{
+    color:white;
+    background-color: black;
+    width: 240px;
+    margin-left: 200px;
+}
+.ninebox{
+    width: 650px;
+    height: 40px;
+  /*  border: 2px solid black;*/
+    margin-top: 0px;
+    margin-left: 420px;
+}
+.nine{
+    margin-top: 10px;
+}
+.tenbox{
+    width: 650px;
+    height: 400px;
+  /*  border: 2px solid black;*/
+    margin-top: 0px;
+    margin-left: 420px;
+
+}
+.elevenbox{
+    width: 650px;
+    height: 180px;
+  /*  border: 2px solid black;*/
+    margin-left: 420px;
+    display: inline-block;
+    margin-top: 5px;
+    
+
+
+}
+.eleven1{
+    line-height: 35px;
+}
+.eleven3{
+    width: 45px;
+    height: 32px;
+   /* border: 2px solid black;*/
+    display: inline-block;
+    background-color: black;
+    color: white;
+    
+}
+.twellbox{
+    width: 650px;
+    height: 400px;
+    /*border: 2px solid black;*/
+    margin-top: 0px;
+    margin-left: 420px;
+}
+input{
+    width: 646px;
+    height: 50px;
+    margin-top: 25px;
+}
+.thirt{
+    margin-top: 20px;
+    width: 180px;
+    height: 35px;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+
+}
+.fourteen{
+    width: 100%;
+    height: 180px;
+   /* border: 2px solid black;*/
+    margin-top: 0px;
+    background-color: aqua;
+}
+.p1{
+    margin-left: 580px;
+    margin-top: 80px;
+}
+.p2{
+    margin-left: 680px;
+    margin-top: -38px;
+
+}
+::placeholder{
+    font-size: 20px;
+}
+.btn12{
+    width: 650px;
+    height: 650px;
+    border: 2px solid black; 
+}
+iframe{
+    width: 100%;
+    height: 100%;
+}
+.btnc{
+    width: 325px;
+    height: 40px;
+    /*border: 2px solid black;*/
+    background-color: beige;
+    text-align: center;
+    font-size: 20px;
+    padding-top: 10px;
+    
+}
+.btn3{
+    width: 320px;
+    height: 40px;
+   /* border: 2px solid black;*/
+    margin-left: 326px;
+    margin-top: -50px;
+    background-color: beige;
+    text-align: center;
+    font-size: 20px;
+    padding-top: 10px;
+    
+}
+.btn12{
+    margin-left: 420px;
+     height: 450px;
+}
+.inner{
+    width: 300px;
+    height: 30px;
+    /*border: 2px solid black;*/
+    margin-left: 10px;
+    text-align: center;
+    padding-top: 2px;
+    color:white;
+    background-color: black;
+    margin-bottom: -10px;
+}
+.p1{
+   padding-top: 90px; 
+   padding-left: 40px; 
+}
+.p2{
+    padding-left: 40px;
+}
